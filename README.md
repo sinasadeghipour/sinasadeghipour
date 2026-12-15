@@ -3,7 +3,7 @@
 **Computer Engineering · University of Isfahan**  
 `AI & Machine Learning` · `FastAPI & Databases` · `IoT & Embedded` · `Algorithms`
 
-> Computer Engineering student building end-to-end software across the stack—from multimodal AI-powered IoT systems, FastAPI backends, and relational databases to classical AI agents and 16-bit x86 Assembly. Currently focused on **Machine Learning & Deep Learning** and open to **Software / AI Internship** opportunities.
+> Computer Engineering student building end-to-end software across the stack—from multimodal AI-powered IoT systems, FastAPI backends, and relational databases to classical AI agents and 16-bit x86 Assembly. Currently focused on **Machine Learning & Deep Learning** .
 
 ---
 
